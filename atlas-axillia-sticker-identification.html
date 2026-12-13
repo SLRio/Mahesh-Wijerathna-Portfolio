@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Sticker Pasting Identification - Mahesh Wijerathna</title>
-  <meta content="Industrial camera quality control upgrade for verifying pen stickers and automatically rejecting pens with missing stickers." name="description">
+  <title>Modbus Networking for VFD and SCADA Systems - Mahesh Wijerathna</title>
+  <meta content="Industrial Modbus communication troubleshooting between variable frequency drives and SCADA, including RS-485 wiring, device settings, and register mapping." name="description">
 
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
@@ -44,12 +44,12 @@
   <main class="main">
     <div class="page-title dark-background">
       <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">Sticker Pasting Identification</h1>
+        <h1 class="mb-2 mb-lg-0">Modbus Networking for VFD and SCADA Systems</h1>
         <nav class="breadcrumbs">
           <ol>
             <li><a href="index.html">Home</a></li>
             <li><a href="index.html#portfolio">Portfolio</a></li>
-            <li class="current">Sticker Pasting Identification</li>
+            <li class="current">Modbus Networking for VFD and SCADA Systems</li>
           </ol>
         </nav>
       </div>
@@ -60,7 +60,7 @@
         <div class="row gy-4">
           <div class="col-lg-8">
             <div class="portfolio-details-slider">
-              <img src="assets/img/portfolio/app-3.jpg" class="img-fluid" alt="Sticker identification system project">
+              <img src="assets/img/portfolio/app-5.jpg" class="img-fluid" alt="Modbus communication troubleshooting for VFD and SCADA systems">
             </div>
           </div>
 
@@ -69,22 +69,23 @@
               <h3>Project information</h3>
               <ul>
                 <li><strong>Company</strong>: Atlas Axillia</li>
-                <li><strong>Application</strong>: Pen assembly machine quality control</li>
-                <li><strong>Inspection</strong>: Sticker presence verification</li>
+                <li><strong>Application</strong>: VFD and SCADA communication</li>
+                <li><strong>Protocol</strong>: Modbus</li>
+                <li><strong>Physical layer</strong>: RS-485</li>
               </ul>
             </div>
             <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-              <h2>Sticker Pasting Identification for the Pen Assembly Machine</h2>
+              <h2>Industrial Communication: Modbus Networking for VFD and SCADA Systems</h2>
               <p>
-                At Atlas Axillia, I worked on a quality control upgrade for the final stage of the pen assembly machine, where a sticker is pasted onto each pen. I integrated an industrial image processing camera into the system to check that every sticker is applied correctly. When the camera detects a missing sticker, the pen is rejected automatically, so incomplete products do not leave the assembly plant. This removes the need for manual checking and keeps quality consistent across production.
+                During my internship, I worked on resolving communication issues in industrial systems where variable frequency drives (VFDs) were connected to SCADA through Modbus. When a drive stopped responding or the SCADA screen showed incorrect or missing data, I traced the fault step by step instead of guessing.
               </p>
-              <h3>What I did</h3>
-              <ul>
-                <li>Integrated an industrial image processing camera into the pen assembly machine.</li>
-                <li>Set up sticker presence verification at the final process.</li>
-                <li>Connected the detection result to automatic rejection of pens with missing stickers.</li>
-              </ul>
-              <p><strong>Skills:</strong> machine vision, image processing, automated quality inspection, reject system integration.</p>
+              <p>
+                I began by checking the physical layer: RS-485 wiring polarity, cable shielding and grounding, termination resistors, and loose terminals. Then I verified the communication settings on each device, including slave address, baud rate, parity, and stop bits, since a single mismatch can bring down the whole network. I also confirmed that the register addresses and data types in the SCADA configuration matched the drive's Modbus register map, and I used diagnostic tools to monitor the traffic and identify timeouts, noise, and duplicate addresses.
+              </p>
+              <p>
+                Through this work, I gained practical experience in how drives, controllers, and supervisory systems exchange data, and how to restore stable communication quickly so production could continue. It also taught me the importance of clear documentation, careful testing after every change, and a systematic approach to troubleshooting.
+              </p>
+              <p><strong>Skills:</strong> Modbus communication, RS-485 wiring, VFD and SCADA troubleshooting, register mapping, industrial network diagnostics.</p>
             </div>
           </div>
         </div>
